@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FreshCatch Fish Market</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <img src="./assets/logo.svg" alt="FreshCatch logo" width="36" height="36"/>
+        <span>FreshCatch</span>
+      </div>
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#fresh">Fresh Fish</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <h1>Fish Market</h1>
+      <p>Premium quality indigenous fish delivered fresh from local farms.</p>
+    </div>
+  </section>
+
+  <main class="container" id="fresh">
+    <h2>Just Arrived — Ultra Fresh!</h2>
+    <p class="muted">These fish arrived within the last few hours.</p>
+  </main>
+
+  <footer id="contact">
+    <div class="container foot">
+      <div>© <span id="year"></span> FreshCatch</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
